@@ -1,4 +1,4 @@
-walking is the default form of movement in scrabdackle.
+walking is the default form of movement in scrabdackle. it is accessible from the very start of the game.
 
 ___
 
