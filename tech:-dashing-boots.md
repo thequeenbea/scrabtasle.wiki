@@ -29,3 +29,9 @@ ___
 ## witchbrand cancel
 
 using the witchbrand in the middle of a dash can be used to prematurely cancel the dash. this can be used to perform some sharper turns with the dash boots.
+
+___
+
+## hyperwalking
+
+by dashing into batnik as they hit you during the bgr little lord cutscene, you can keep the dash speed while walking for the rest of the time blue is in the room. this can be used to make the fight easier, but unfortunately the speed cannot be conserved between rooms.
