@@ -4,7 +4,7 @@ ___
 
 ## speed
 
-the max speed cap is 160, or ~2.67 pixels every second, and blue accelerates by 50 speed every frame.
+the max speed cap for walking is 160, or ~2.67 pixels every second, and blue accelerates by 50 speed every frame.
 
 x and y speed values depend on what keys are pressed (still figuring the exact logistics out), but the magnitude is always equal to the speed mentioned above.
 
