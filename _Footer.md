@@ -18,7 +18,7 @@ ___
 
 [dashing boots](https://github.com/thequeenbea/scrabtasle/wiki/tech:-dashing-boots)
 
-[pinwheel](https://github.com/thequeenbea/scrabtasle/wiki/tech:-scry)
+[pinwheel](https://github.com/thequeenbea/scrabtasle/wiki/tech:-pinwheel)
 
 ## tertiary spells
 
