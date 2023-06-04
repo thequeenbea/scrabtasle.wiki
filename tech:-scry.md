@@ -1,4 +1,4 @@
-the scry can be used to add journal entries to the notebook. it is accessible from the first room in the game.
+the scryglass can be used to add journal entries to the notebook. it is accessible from the first room in the game.
 
 ___
 
