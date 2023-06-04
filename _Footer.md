@@ -1,3 +1,7 @@
+# tech
+
+___
+
 ## general
 
 [walking](https://github.com/thequeenbea/scrabtasle/wiki/tech:-walking)
@@ -17,3 +21,5 @@
 ## tertiary spells
 
 [scry](https://github.com/thequeenbea/scrabtasle/wiki/tech:-scry)
+
+___
