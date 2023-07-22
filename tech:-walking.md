@@ -14,7 +14,7 @@ ___
 
 by alternating between inputs, blue can move at a more optimal angle over cardinal and ordinal directions.
 
-(ex: alternate between w,d for 2 frames and w for 1 frame instead of two long w.d and w inputs)
+(ex: alternate between w,d for 2 frames and w for 1 frame instead of two long w,d and w inputs)
 
 ___
 
