@@ -12,6 +12,10 @@ keep in mind that you must press proceed while in the room you picked it up in t
 
 ___
 
-## dash cancel
+## witchdashing
 
-using the witchbrand in the middle of a dash can be used to prematurely cancel the dash. this can be used to perform some sharper turns with the dash boots.
+using the witchbrand in the middle of a dash will cancel the dash prematurely. however, by clicking on the sidebar with the witchbrand, blue will return to full walking speed without entering the witchbrand state or using any of the magic condenser.
+
+*the most optimal way to witchdash* is to press space, click the sidebar 10 frames later, and then press space again another 6 frames later, which can all be repeated. this will average to 346.25 speed every frame, compared to ~290.91 from regular optimal dashing.
+
+this has not been seen to have any benefits when combined with bgn.
